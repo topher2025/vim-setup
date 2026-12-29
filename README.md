@@ -1,7 +1,7 @@
 # Vim Setup
 
 ## Dependencies:
-* Only works on Debian-based systems (right now) due to use of the `apt` pkg-mng
+* Requires either `apt` or `zypper` as pkg-mngs
 * Requires `git` and `npm`
 * Will require sudo (to install clangd LSP)
 
