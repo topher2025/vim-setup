@@ -55,4 +55,14 @@ npm install -g pyright
 npm install -g typescript typescript-language-server
 npm install -g vscode-langservers-extracted
 npm install -g bash-language-server
-sudo apt install clangd
+
+if command -v apt-get >/dev/null 2>&1; then
+        sudo apt-get update &&
+        sudo apt-get install -y clangd
+elif command -v zypper >/dev/null 2>&1; then
+    sudo zypper --non-interactive install clang
+else
+    echo "Error: Unsupported package manager."
+    return 1
+fi
+
