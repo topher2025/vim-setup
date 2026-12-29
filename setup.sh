@@ -24,8 +24,9 @@ install_repo() {
 }
 
 # Install Pathogen
-mkdir -p "$HOME/.vim/autoload" "$HOME/.vim/bundle"
-install_repo "https://github.com/tpope/vim-pathogen.git"  "$HOME/.vim/autoload/pathogen.vim"
+mkdir -p "$HOME/.vim/autoload" "$HOME/.vim/bundle" "$HOME/.vim/.temp"
+install_repo "https://github.com/tpope/vim-pathogen.git"  "$HOME/.vim/.temp/pathogen"
+cp $HOME/.vim/.temp/pathogen/autoload/pathogen.vim $HOME/.vim/autoload/
 
 
 # Install Plugins
@@ -66,3 +67,5 @@ else
     return 1
 fi
 
+# Clean up
+sudo rm -r $HOME/.vim/.temp/
