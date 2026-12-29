@@ -51,10 +51,10 @@ install_repo "https://github.com/preservim/nerdtree.git"  "$HOME/.vim/bundle/ner
 
 
 # Install LSPs
-npm install -g pyright
-npm install -g typescript typescript-language-server
-npm install -g vscode-langservers-extracted
-npm install -g bash-language-server
+sudo npm install -g pyright
+sudo npm install -g typescript typescript-language-server
+sudo npm install -g vscode-langservers-extracted
+sudo npm install -g bash-language-server
 
 if command -v apt-get >/dev/null 2>&1; then
         sudo apt-get update &&
